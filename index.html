@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="纯 HTML、CSS 与少量 JavaScript 实现的响应式错位双列视频服务展示布局。">
+  <title>响应式错位服务展示</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <section class="services" aria-labelledby="services-title">
+      <h1 id="services-title" class="visually-hidden">我们的服务</h1>
+
+      <div class="services-grid">
+        <article class="service-card service-card--linked">
+          <h2 class="service-card__title">
+            <a href="#">品牌与视觉</a>
+          </h2>
+          <p class="service-card__desc">从品牌标识到包装体系，为企业建立统一、清晰且可持续延展的视觉语言。</p>
+          <a class="service-card__media" href="#" aria-label="查看品牌与视觉服务">
+            <video
+              class="service-card__video js-hover-video"
+              muted
+              playsinline
+              loop
+              preload="auto"
+              src="images/web01.mp4"
+              aria-label="品牌与视觉服务视频预览"
+            ></video>
+          </a>
+          <ul class="tag-list" aria-label="品牌与视觉服务标签">
+            <li>品牌策略</li>
+            <li>标志设计</li>
+            <li>视觉识别</li>
+            <li>包装设计</li>
+            <li>品牌手册</li>
+          </ul>
+        </article>
+
+        <article class="service-card service-card--linked">
+          <h2 class="service-card__title">
+            <a href="#">网站设计</a>
+          </h2>
+          <p class="service-card__desc">兼顾品牌表达、内容结构与转化效率，构建适合长期运营的响应式网站体验。</p>
+          <a class="service-card__media" href="#" aria-label="查看网站设计服务">
+            <video
+              class="service-card__video js-hover-video"
+              muted
+              playsinline
+              loop
+              preload="auto"
+              src="images/web02.mp4"
+              aria-label="网站设计服务视频预览"
+            ></video>
+          </a>
+          <ul class="tag-list" aria-label="网站设计服务标签">
+            <li>企业官网</li>
+            <li>落地页</li>
+            <li>产品网站</li>
+            <li>电子商务</li>
+            <li>转化优化</li>
+          </ul>
+        </article>
+
+        <article class="service-card service-card--linked">
+          <h2 class="service-card__title">
+            <a href="#">UI / UX 设计</a>
+          </h2>
+          <p class="service-card__desc">围绕真实使用场景梳理信息架构、交互路径和界面细节，让产品更清晰、更易用。</p>
+          <a class="service-card__media" href="#" aria-label="查看 UI UX 设计服务">
+            <video
+              class="service-card__video js-hover-video"
+              muted
+              playsinline
+              loop
+              preload="auto"
+              src="images/web03.mp4"
+              aria-label="UI UX 设计服务视频预览"
+            ></video>
+          </a>
+          <ul class="tag-list" aria-label="UI UX 设计服务标签">
+            <li>移动端设计</li>
+            <li>Web App 设计</li>
+          </ul>
+        </article>
+
+        <article class="service-card service-card--linked">
+          <h2 class="service-card__title">
+            <a href="#">开发实现</a>
+          </h2>
+          <p class="service-card__desc">将设计方案转化为快速、稳定、易维护的前端页面与业务功能，兼顾性能与扩展性。</p>
+          <a class="service-card__media" href="#" aria-label="查看开发实现服务">
+            <video
+              class="service-card__video js-hover-video"
+              muted
+              playsinline
+              loop
+              preload="auto"
+              src="images/web04.mp4"
+              aria-label="开发实现服务视频预览"
+            ></video>
+          </a>
+          <ul class="tag-list" aria-label="开发实现服务标签">
+            <li>前端开发</li>
+            <li>响应式开发</li>
+            <li>Web 应用</li>
+          </ul>
+        </article>
+
+        <article class="service-card service-card--linked">
+          <h2 class="service-card__title">
+            <a href="#">设计系统</a>
+          </h2>
+          <p class="service-card__desc">建立可复用的组件、规范与文档体系，让团队协作更一致，也让产品迭代更高效。</p>
+          <a class="service-card__media" href="#" aria-label="查看设计系统服务">
+            <video
+              class="service-card__video js-hover-video"
+              muted
+              playsinline
+              loop
+              preload="auto"
+              src="images/web05.mp4"
+              aria-label="设计系统服务视频预览"
+            ></video>
+          </a>
+          <ul class="tag-list" aria-label="设计系统服务标签">
+            <li>组件库</li>
+            <li>样式规范</li>
+            <li>设计文档</li>
+            <li>品牌规范</li>
+          </ul>
+        </article>
+      </div>
+
+      <a class="services-cta" href="#">
+        <span aria-hidden="true">→</span>
+        <span>查看全部服务</span>
+      </a>
+    </section>
+  </main>
+</body>
+</html>
